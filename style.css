@@ -1,0 +1,23 @@
+body{
+
+    background-color: #f5f1e8;
+    font-family: Arial;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.container{
+
+    margin: auto;
+    max-width: 800px;
+    padding: 20px;
+    text-wrap: wrap;
+}
+
+h1{
+    text-align: center;
+    color:  #6B7F6B;
+}
+
